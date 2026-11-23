@@ -30,6 +30,7 @@ Sections:
 
 We know it's not complete, but we hope it's useful as is, and that others will improve it by adding more topics and resources, fixing any errors, trying it out and reporting what is learned, etc.
 
+
 ## About this repository
 
 ### Code of Conduct
@@ -54,6 +55,21 @@ If you use this work, please credit/cite it and the [authors](./AUTHORS.md).
 3. Make your change
 4. Push to your fork and [submit a pull request](https://github.com/corsa-center/software-sustainability-training-material/compare)
 5. Pat yourself on the back and wait for your pull request to be reviewed and merged.
+
+### Editing and editors
+
+#### Editorial process
+
+Minor pull requests can be merged by any editor. Major pull requests will be discussed by the editors, and subject to a majority vote.
+
+#### Current editors
+* Daniel S. Katz, [@danielskatz](http://github.com/danielskatz), https://orcid.org/0000-0001-5934-7525
+* Greg Watson, [@jarrah42](http://github.com/jarrah42), https://orcid.org/0000-0002-8591-2441
+
+#### Editor processes
+1. Additional editors are welcome to join via opening an issue in this repository, stating their interest in being an editor and relevant work.
+2. Decisions on new editor applications are made by discussion of the existing editors
+3. An editor can step down at any time by notifying the other editors
 
 ## Acknowledgements
 
