@@ -17,8 +17,9 @@
     * What OSS foundations do  
     * How this helps a project  
     * How this doesn't help a project  
-    * How to choose one  
-    * How to join one  
+    * How to choose a foundation
+    * Things to consider when starting a project that intends to join a foundation  
+    * How to join a foundation as an existing projects 
     * Examples / case studies from project/foundation pairings  
   * Material  
     * Existing CORSA website contents  
