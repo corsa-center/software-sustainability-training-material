@@ -34,7 +34,22 @@
   * Material  
     * [NSF's I-Corps material](https://www.nsf.gov/funding/initiatives/i-corps/about-i-corps)  
 
-4.4. Seeking funding best practices
+4.4. Sponsorship platforms
+
+  * Topics
+    * Types of platforms
+    * Funding models/approaches
+    * Pitfalls/limitations
+    * List/description of major platforms
+  * Material
+    * GitHub sponsors
+    * Patreon
+    * Liberapay
+    * Open Collective
+    * Tidelift
+    * oss.fund
+
+4.5. Seeking funding best practices
 
   * Topics  
     * Program officer relationship building  
@@ -45,7 +60,7 @@
   * Material  
     * Unknown  
 
-4.5. Business development  
+4.6. Business development  
 
   * Topics
     * Unknown
@@ -54,7 +69,7 @@
       * (Note: this material isn't public)  
     * [NSF's I-Corps material](https://www.nsf.gov/funding/initiatives/i-corps/about-i-corps)  
 
-4.6. Misc materials
+4.7. Misc materials
 
   * [A guide to the best revenue models and funding sources for your digital resources, Nancy Maron, Ithaka S+R, March 2014](http://www.sr.ithaka.org/wp-content/uploads/2015/08/Jisc_Report_032614.pdf)  
   * [Framework for Post-Grant Sustainability Planning, Ithaka S+R, 2015](https://sr.ithaka.org/wp-content/uploads/2015/08/Sustainability_Planning_Tool.pdf)
