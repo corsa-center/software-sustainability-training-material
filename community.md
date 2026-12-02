@@ -82,7 +82,9 @@
     * How can they be used  
     * Maturity models & badges  
   * Material  
-    * [CHAOSS](https://www.chaoss.community/))  
+    * [CASS Sustainability Metrics Report v3](https://doi.org/10.5281/zenodo.17704989)
+    * [CORSA Sustainability Metrics Dashboard](https://corsa.center/dashboard)
+    * [CHAOSS](https://www.chaoss.community/)
     * [https\://www\.foo.be/2026/08/Open-Source-Metrics.html](https://www.foo.be/2026/08/Open-Source-Metrics.html)  
     * CASS [Metrics working group](https://cass.community/working-groups/metrics.html)
     * CASS [Impact framework working group](https://cass.community/working-groups/impact-framework.html)  
